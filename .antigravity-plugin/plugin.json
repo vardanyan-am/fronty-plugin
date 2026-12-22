@@ -1,0 +1,27 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "fronty",
+  "version": "1.0.0",
+  "description": "Build and run your Fronty websites by asking: pages, design, leads, visits, data and domains.",
+  "author": {
+    "name": "Fronty, Inc.",
+    "url": "https://fronty.com"
+  },
+  "homepage": "https://fronty.com",
+  "license": "MIT",
+  "keywords": [
+    "website builder",
+    "websites",
+    "landing pages",
+    "web design",
+    "analytics",
+    "small business"
+  ],
+  "displayName": "Fronty",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Build me a website for my bakery",
+    "How did my website do this week?",
+    "Go through my new leads"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "fronty",
+  "version": "1.0.0",
+  "description": "Build and run your Fronty websites by asking: pages, design, leads, visits, data and domains.",
+  "author": {
+    "name": "Fronty, Inc.",
+    "url": "https://fronty.com"
+  },
+  "homepage": "https://fronty.com",
+  "license": "MIT",
+  "keywords": [
+    "website builder",
+    "websites",
+    "landing pages",
+    "web design",
+    "analytics",
+    "small business"
+  ],
+  "logo": "assets/logo.png"
+}

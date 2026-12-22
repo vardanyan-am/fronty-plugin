@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "fronty": {
+      "serverUrl": "https://api.fronty.com/mcp"
+    }
+  }
+}
